@@ -1,0 +1,9 @@
+{
+  "validPayment": {
+    "nameOnCard": "saeed",
+    "cardNumber": "1234512345",
+    "cvc": "123",
+    "month": "2",
+    "year": "2026"
+  }
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Test Suite">
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="Tests.AuthTests"/>
+            <class name="Tests.CartTests"/>
+            <class name="Tests.ContactUsTests"/>
+            <class name="Tests.PlaceOrderTests"/>
+            <class name="Tests.ProductTests"/>
+            <class name="Tests.ScrollTests"/>
+            <class name="Tests.SubscriptionTests"/>
+            <class name="Tests.TestCasesTests"/>
+        </classes>
+    </test>
+
+</suite>

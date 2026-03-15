@@ -1,0 +1,30 @@
+{
+  "signupUser": {
+    "email": "saeedgamal250678888@test.com",
+    "name": "saeed",
+    "gender": "Mr",
+    "password": "saeed123",
+    "day": "30",
+    "month": "October",
+    "year": "2002",
+    "firstName": "saeed",
+    "secondName": "gamal",
+    "address": "future city",
+    "country": "India",
+    "state": "India",
+    "city": "India",
+    "zipcode": "123123",
+    "mobile": "1234512345"
+  },
+
+  "validLoginUser": {
+    "email": "saeedgamal250678888@test.com",
+    "password": "saeed123",
+    "name": "saeed"
+  },
+
+  "invalidLoginUser": {
+    "email": "dajesacn@gmail.com",
+    "password": "saeed55555"
+  }
+}

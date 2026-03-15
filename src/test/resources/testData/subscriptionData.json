@@ -1,0 +1,8 @@
+{
+  "validSubscription": {
+    "email": "saeedgamal22@test.com"
+  },
+  "invalidSubscription": {
+    "email": "invalidemail@test.com"
+  }
+}
